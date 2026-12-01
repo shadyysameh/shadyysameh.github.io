@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2 2 60 60">
+  <defs>
+    <linearGradient id="tube" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffc7a1"/>
+      <stop offset=".45" stop-color="#ff5a6e"/>
+      <stop offset="1" stop-color="#c4173d"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset=".5" stop-color="#fff4ea"/>
+      <stop offset=".5" stop-color="#ff5a6e"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 15 C41 8 21 8 18 18 C15 28 26 30 32 32 C40 34.5 49 37 46 46.5 C43 56 24 56 18 49" fill="none" stroke="#2a0509" stroke-width="13" stroke-linecap="round"/>
+  <path d="M46 15 C41 8 21 8 18 18 C15 28 26 30 32 32 C40 34.5 49 37 46 46.5 C43 56 24 56 18 49" fill="none" stroke="url(#tube)" stroke-width="9" stroke-linecap="round"/>
+  <path d="M46 15 C41 8 21 8 18 18 C15 28 26 30 32 32 C40 34.5 49 37 46 46.5 C43 56 24 56 18 49" fill="none" stroke="#ffe3d2" stroke-width="2.4" stroke-linecap="round" opacity=".6" transform="translate(-1.6 -1.3)"/>
+  <g transform="translate(32 32) rotate(-73)">
+    <rect x="-6.5" y="-13" width="13" height="26" rx="6.5" fill="url(#cap)" stroke="#2a0509" stroke-width="2.2"/>
+  </g>
+</svg>
